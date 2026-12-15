@@ -30,6 +30,7 @@ No. Only a public track link.
 - [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh) — find lyrics
 - [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh) — translator
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot?start=s_gh) — AI assistant
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) — TikTok video without watermark, 20/day
 
 ## About the developer
 

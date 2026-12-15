@@ -26,7 +26,7 @@ No. Only a public track link.
 
 ## Other bots of the network
 
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — Suno track to MP3 320
+- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — Suno track to MP3
 - [@text_pesni_robot](https://t.me/text_pesni_robot?start=s_gh) — find lyrics
 - [@perevod_robot_bot](https://t.me/perevod_robot_bot?start=s_gh) — translator
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot?start=s_gh) — AI assistant
